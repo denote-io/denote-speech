@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "denote.speech",
   "name": "Speech, voice notes, and transcription",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local voices, private microphone recordings, and reviewable NVIDIA Nemotron transcription.",
   "publisher": { "name": "Denote", "url": "https://github.com/mbianchidev/denote" },
   "license": "MIT",
