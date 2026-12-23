@@ -5,7 +5,7 @@
     "kind": "source",
     "sourcePath": "plugins/speech",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v0.12.0/denote.speech-0.1.0.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v0.12.0/denote.speech-0.1.0.tgz",
       "sha256": "180f2efeee3058c4f2efae2c59db88ccc2b282579c39d9c7521c7d49e3970c92",
       "sizeBytes": 16661
     }
@@ -16,7 +16,7 @@
     "kind": "source",
     "sourcePath": "plugins/speech",
     "artifact": {
-      "url": "https://github.com/mbianchidev/denote/releases/download/v1.0.0-rc.1/denote.speech-0.1.1.tgz",
+      "url": "https://github.com/denote-io/denote/releases/download/v1.0.0-rc.1/denote.speech-0.1.1.tgz",
       "sha256": "2e02bfa6c7f7aff3f486d6774cae4c8814247de4443043d9fb330a6eb4dc4e28",
       "sizeBytes": 16688
     }
